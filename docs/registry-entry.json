@@ -1,0 +1,21 @@
+{
+  "id": "92",
+  "slug": "spinwheel",
+  "name": "Decision & Date Night Wheel",
+  "tagline": "Spin a physics-weighted roulette wheel with Web Audio ticks to decide dinner, movies, or weekend trips.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://spinwheel.004044.xyz",
+  "secondaryUrl": "https://spinwheel.004044.xyz",
+  "related": [
+    "91",
+    "94",
+    "12"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
